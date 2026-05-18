@@ -1,0 +1,147 @@
+#root {
+  min-height: 100vh;
+}
+
+.auth-page {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 32px;
+  background: #f3f4f6;
+}
+
+.auth-card {
+  position: relative;
+  width: 552px;
+  min-height: 450px;
+  margin-top: 28px;
+  padding: 68px 72px 40px;
+  background: #ffffff;
+  border-radius: 24px;
+}
+
+.close-button {
+  position: absolute;
+  top: 22px;
+  right: 24px;
+  width: 32px;
+  height: 32px;
+  border: none;
+  background: transparent;
+  color: #9aa4b2;
+  font-size: 34px;
+  line-height: 28px;
+  cursor: pointer;
+}
+
+.auth-form {
+  display: flex;
+  flex-direction: column;
+}
+
+.auth-form h1 {
+  margin: 0 0 24px;
+  color: #141c24;
+  font-size: 34px;
+  font-weight: 700;
+  line-height: 1.1;
+}
+
+.auth-description {
+  max-width: 320px;
+  margin: 0 0 24px;
+  color: #141c24;
+  font-size: 17px;
+  line-height: 1.45;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 16px;
+}
+
+.field input {
+  width: 100%;
+  height: 48px;
+  padding: 0 14px;
+  border: 1px solid #ccd3dd;
+  border-radius: 6px;
+  outline: none;
+  color: #141c24;
+  background: #ffffff;
+  font-size: 16px;
+}
+
+.field input::placeholder {
+  color: #7d8896;
+}
+
+.field input:focus {
+  border-color: #1975ff;
+}
+
+.field-error {
+  margin-top: 8px;
+  color: #f64c4c;
+  font-size: 14px;
+  line-height: 1.3;
+}
+
+.api-error {
+  margin: 0 0 16px;
+  color: #f64c4c;
+  font-size: 14px;
+  line-height: 1.4;
+}
+
+.primary-button {
+  width: 344px;
+  height: 56px;
+  align-self: center;
+  margin-top: 8px;
+  border: none;
+  border-radius: 28px;
+  background: #1975ff;
+  color: #ffffff;
+  font-size: 17px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.primary-button:hover {
+  background: #0052cc;
+}
+
+.primary-button:disabled {
+  background: #cce0ff;
+  cursor: default;
+}
+
+.resend-button {
+  align-self: center;
+  margin-top: 28px;
+  border: none;
+  background: transparent;
+  color: #495160;
+  font-size: 17px;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+.resend-button:disabled {
+  color: #9aa4b2;
+  cursor: default;
+}
+
+.session-data {
+  max-height: 180px;
+  overflow: auto;
+  padding: 16px;
+  border-radius: 8px;
+  background: #f3f4f6;
+  color: #141c24;
+  font-size: 13px;
+  line-height: 1.4;
+}
