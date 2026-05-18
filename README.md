@@ -75,7 +75,7 @@ npm run build
 Для подключения реального API нужно создать файл `.env` в корне проекта и указать адрес API:
 
 ```txt
-VITE_API_URL=https://your-api-url.com
+VITE_API_URL=https
 ```
 
 После этого приложение будет отправлять запросы на указанный API.
